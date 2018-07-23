@@ -8,4 +8,4 @@ This project includes a `Jenkinsfile` that requires the following credentials to
 
 |Credential|Type|Description|
 |---|---|---|
-|${ENV}.cloudhub.credentials|Username/Password|Credentials for logging into CloudHub, for the deployment. `ENV` Must be defined in Jenkins, too.|
+|`${ENV}.cloudhub.credentials`|Username/Password|Credentials for logging into CloudHub, for the deployment. `ENV` Must be defined in Jenkins, too.|
